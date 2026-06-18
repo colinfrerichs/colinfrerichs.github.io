@@ -3,79 +3,298 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Colin Frerichs</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <meta
+      name="description"
+      content="Colin Frerichs — Frontend Engineer with 5+ years building responsive, interactive web applications and data-driven SaaS platforms."
+    />
+    <title>Colin Frerichs — Frontend Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <main>
-      <section>
-        <h1>Welcome!</h1>
-          <p
-            >Hi, I'm Colin Frerichs, a frontend software engineer focused on
-            building products that make a meaningful impact on people's
-            lives.</p
-          >
-          <p>
-            Throughout my career, I've worked on educational platforms that
-            help students learn more effectively, automation solutions that
-            streamline workflows, and accessible web experiences that make
-            technology easier for everyone to use.
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <nav aria-label="Site navigation">
+      <div class="container nav-inner">
+        <span class="nav-brand">cf /</span>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main id="main">
+      <div class="container">
+        <!-- Hero -->
+        <section id="hero" aria-labelledby="hero-heading">
+          <p class="eyebrow">Frontend Engineer</p>
+          <h1 id="hero-heading">
+            Colin Frerichs<span class="cursor" aria-hidden="true"></span>
+          </h1>
+          <p class="hero-sub">
+            5+ years building responsive, accessible web applications and
+            data-driven SaaS platforms. React, TypeScript, and a bias toward
+            clean systems that hold up at scale.
           </p>
-          <p>
-            I enjoy turning complex problems into intuitive, user-focused
-            products that create real value and enrich people's lives.
-          </p>
-        <nav>
-          <ul>
-              <li><a>linkedin</a></li>
-              <li><a>github</a></li>
-            </ul>
-        </nav>
-      </section>
-      <section>
-        <h2>Projects</h2>
-        <article>
-          <h3>zyBooks Content Tools</h3>
-        </article>
-        <article>
-          <h3>zyBooks Animtion Builder</h3>
-        </article>
-        <article>
-          <h3>Meta Data Pipeline</h3>
-        </article>
-        <article>
-          <h3>Macro Diary</h3>
-        </article>
-      </section>
-      <section>
-        <h2>About Me</h2>
-        <p>I've always enjoyed building things.</p>
-        <p>
-          In my professional life, that means creating web applications and
-          user experiences that enrich people's lives and help them learn,
-          work, and solve problems. In my personal life, I enjoy creative
-          hobbies like 3D modeling and sculpting, printing and painting
-          tabletop armies for wargaming, playing music, and photography.
-        </p>
-        <p>I enjoy the creative potential technology gives us to build and share ideas in entirely new ways.</p>
-        <h3>Stack & Tools</h3>
-        <div>
-          <ul>
-            <li></li>
-          </ul>
-        </div>
-      </section>
-      <section>
-        <h2>Creative Works</h2>
-      </section>
-      <section>
-        <h2>Contact</h2>
-        <p>
-          <a href="mailto:colinfrerichs@me.com">colinfrerichs@me.com</a>
-        </p>
-      </section>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#contact">Get in touch</a>
+            <a class="btn btn-ghost" href="#experience">View work</a>
+          </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" aria-labelledby="skills-heading">
+          <h2 id="skills-heading">Skills</h2>
+          <div class="skills-grid">
+            <div class="skill-group">
+              <h3>Frontend</h3>
+              <div class="tags">
+                <span class="tag">React</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Next.js</span>
+                <span class="tag">Ember.js</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Tailwind CSS</span>
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">Redux</span>
+                <span class="tag">WCAG</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h3>Backend</h3>
+              <div class="tags">
+                <span class="tag">Node.js</span>
+                <span class="tag">Express.js</span>
+                <span class="tag">REST APIs</span>
+                <span class="tag">GraphQL</span>
+                <span class="tag">Python</span>
+                <span class="tag">Flask</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Prisma</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h3>Tooling</h3>
+              <div class="tags">
+                <span class="tag">Git</span>
+                <span class="tag">AWS</span>
+                <span class="tag">Docker</span>
+                <span class="tag">CI/CD</span>
+                <span class="tag">Vite</span>
+                <span class="tag">Vercel</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h3>Workflow</h3>
+              <div class="tags">
+                <span class="tag">Agile/Scrum</span>
+                <span class="tag">TDD</span>
+                <span class="tag">Code Review</span>
+                <span class="tag">Jira</span>
+                <span class="tag">GitHub Copilot</span>
+                <span class="tag">Claude Code</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" aria-labelledby="experience-heading">
+          <h2 id="experience-heading">Experience</h2>
+          <div class="experience-list">
+            <article class="exp-item">
+              <div class="exp-header">
+                <span class="exp-title"
+                  >Operations Manager — Analytics Engineering</span
+                >
+                <span class="exp-date">Feb 2024 – Present</span>
+              </div>
+              <p class="exp-company">Meta (Contract) · Remote</p>
+              <ul class="exp-bullets" aria-label="Responsibilities at Meta">
+                <li>
+                  Developed reusable SQL query workflows supporting campaign
+                  performance analysis and operational reporting for Meta
+                  Horizon teams.
+                </li>
+                <li>
+                  Built and maintained complex SQL queries to transform
+                  large-scale operational datasets into accessible business
+                  insights for cross-functional teams.
+                </li>
+                <li>
+                  Developed a Python-based data pipeline to automate recurring
+                  analytics and reporting processes, reducing manual overhead
+                  and improving consistency across internal systems.
+                </li>
+              </ul>
+            </article>
+
+            <article class="exp-item">
+              <div class="exp-header">
+                <span class="exp-title">Software Engineer — Frontend</span>
+                <span class="exp-date">Dec 2020 – Feb 2024</span>
+              </div>
+              <p class="exp-company">zyBooks · Remote</p>
+              <ul class="exp-bullets" aria-label="Responsibilities at zyBooks">
+                <li>
+                  Built interactive educational learning tools using React and
+                  Ember.js, supporting thousands of daily users with reusable
+                  component libraries and Tailwind CSS design systems.
+                </li>
+                <li>
+                  Developed accessible WCAG-compliant UI components supporting
+                  screen readers and keyboard navigation across student-facing
+                  platforms.
+                </li>
+                <li>
+                  Built full-stack admin interfaces integrating with Flask REST
+                  APIs, enabling institutions to manage internal data through
+                  responsive web applications.
+                </li>
+                <li>
+                  Co-developed an animation authoring platform using Ember.js
+                  and Konva.js, enabling content creators to build interactive
+                  educational visualizations.
+                </li>
+                <li>
+                  Maintained and extended a large legacy codebase through code
+                  reviews and architectural improvements to long-term platform
+                  stability.
+                </li>
+              </ul>
+            </article>
+
+            <article class="exp-item">
+              <div class="exp-header">
+                <span class="exp-title">Software Engineer</span>
+                <span class="exp-date">Mar 2019 – Jul 2020</span>
+              </div>
+              <p class="exp-company">Robot 27 · Irvine, CA</p>
+              <ul class="exp-bullets" aria-label="Responsibilities at Robot 27">
+                <li>
+                  Designed software systems supporting robotic automation
+                  workflows for manufacturing clients.
+                </li>
+                <li>
+                  Programmed and validated robotic workflows to improve
+                  reliability, safety, and operational efficiency in production
+                  environments.
+                </li>
+                <li>
+                  Collaborated with client engineering teams to deploy
+                  automation solutions and document technical workflows for
+                  long-term maintainability.
+                </li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" aria-labelledby="projects-heading">
+          <h2 id="projects-heading">Projects</h2>
+          <div class="projects-grid">
+            <article class="project-card">
+              <h3>Macro Diary</h3>
+              <p>
+                Full-stack health tracking SPA with a React frontend and RESTful
+                Node/Express API. Uses PostgreSQL for structured time-series
+                data and modular React hooks for scalable state management and
+                clean client-server integration.
+              </p>
+              <div class="tags" style="margin-bottom: 1rem">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">Express</span>
+                <span class="tag">PostgreSQL</span>
+              </div>
+              <a
+                class="project-link"
+                href="https://github.com/colinfrerichs"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View on GitHub ↗
+              </a>
+            </article>
+
+            <article class="project-card">
+              <h3>React / Next.js Applications</h3>
+              <p>
+                A collection of responsive SPAs demonstrating modern frontend
+                patterns — reusable components, client-side routing, and custom
+                hooks for shared state and API logic abstraction.
+              </p>
+              <div class="tags" style="margin-bottom: 1rem">
+                <span class="tag">React</span>
+                <span class="tag">Next.js</span>
+                <span class="tag">TypeScript</span>
+              </div>
+              <a
+                class="project-link"
+                href="https://github.com/colinfrerichs"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View on GitHub ↗
+              </a>
+            </article>
+          </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" aria-labelledby="contact-heading">
+          <h2 id="contact-heading">Contact</h2>
+          <div class="contact-grid">
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <a class="contact-value" href="mailto:colinfrerichs@me.com"
+                >colinfrerichs@me.com</a
+              >
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">LinkedIn</span>
+              <a
+                class="contact-value"
+                href="https://linkedin.com/in/colin-frerichs"
+                target="_blank"
+                rel="noopener noreferrer"
+                >linkedin.com/in/colin-frerichs/</a
+              >
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">GitHub</span>
+              <a
+                class="contact-value"
+                href="https://github.com/colinfrerichs"
+                target="_blank"
+                rel="noopener noreferrer"
+                >github.com/colinfrerichs</a
+              >
+            </div>
+          </div>
+        </section>
+      </div>
     </main>
+
     <footer>
-      <p>&copy; 2026 Colin Frerichs</p>
+      <div class="container">
+        <p>Colin Frerichs · Frontend Engineer · <span id="year"></span></p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
   </body>
 </html>
